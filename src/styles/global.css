@@ -1,10 +1,10 @@
 @import 'tailwindcss';
-@import '@/styles/light.css';
-@import '@/styles/light-mc.css';
-@import '@/styles/light-hc.css';
-@import '@/styles/dark.css';
-@import '@/styles/dark-mc.css';
-@import '@/styles/dark-hc.css';
+@import './light.css';
+@import './light-mc.css';
+@import './light-hc.css';
+@import './dark.css';
+@import './dark-mc.css';
+@import './dark-hc.css';
 
 @theme inline {
   --color-*: initial;
